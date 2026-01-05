@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Task Manager</h1>
+            <button id="themeToggle">🌙</button>
+        </header>
+
+
+        <div class="task-form">
+            <input type="text" id="taskInput" placeholder="Enter task" />
+            <input type="date" id="dueDate" />
+            <select id="priority">
+                <option value="Low">Low</option>
+                <option value="Medium">Medium</option>
+                <option value="High">High</option>
+            </select>
+            <select id="category">
+                <option value="Work">Work</option>
+                <option value="Personal">Personal</option>
+                <option value="Study">Study</option>
+            </select>
+            <button id="addTask">Add Task</button>
+        </div>
+
+
+        <input type="text" id="search" placeholder="Search tasks..." />
+
+
+        <div class="filters">
+            <button data-filter="all">All</button>
+            <button data-filter="completed">Completed</button>
+            <button data-filter="pending">Pending</button>
+        </div>
+
+
+        <ul id="taskList"></ul>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
